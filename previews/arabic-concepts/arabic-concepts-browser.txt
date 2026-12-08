@@ -1,0 +1,11 @@
+PASS: كبير وصغير seven responsive sizes, credit and RTL
+PASS: كبير وصغير completion seven responsive sizes, credit and RTL
+PASS: كبير وصغير eight full rounds, retry, double-score guard, pause and replay
+PASS: كثير وقليل seven responsive sizes, credit and RTL
+PASS: الورود في المزهرية seven responsive sizes, credit and RTL
+PASS: كثير وقليل completion seven responsive sizes, credit and RTL
+PASS: كثير وقليل eight full rounds, retry, double-score guard, pause and replay
+PASS: طويل وقصير seven responsive sizes, credit and RTL
+PASS: طويل وقصير completion seven responsive sizes, credit and RTL
+PASS: طويل وقصير eight full rounds, retry, double-score guard, pause and replay
+PASS: Independent preferences persist, empty guard and muted Arabic without speech

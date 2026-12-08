@@ -1,0 +1,29 @@
+.ar-concepts{font-family:Tajawal,Tahoma,Arial,sans-serif}
+.ar-concepts :is(h1,h2,h3,button,.site-bar-title){font-family:inherit;letter-spacing:0}
+.ac-game{height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.ac-main{flex:1;min-height:0;display:flex;flex-direction:column;padding:12px 4% 16px;width:100%;max-width:1280px;margin:auto}
+.ac-progress{text-align:center;font-size:14px;color:#887590;flex:none}
+.ac-instruction{text-align:center;flex:none}
+.ac-instruction small{font-size:12px;color:#9c8b96}
+.ac-instruction h1{font-size:clamp(25px,3vw,40px);line-height:1.5;margin:8px 0 12px}
+.ar-concepts .game-play-area{align-items:center;justify-content:center}
+.ac-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;width:min(100%,596px);height:min(100%,240px);min-height:0}
+.ac-option{min-width:0;min-height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12px;border:2px solid #e3d8e9;border-radius:24px;background:#fffdf8;box-shadow:0 5px 0 #65517809;touch-action:manipulation}
+.ac-option>span{font-size:14px;color:#9b86ad}
+.ac-art{width:100%;height:calc(100% - 24px);min-height:0;display:flex;align-items:flex-end;justify-content:center}
+.ac-animal{display:flex;align-items:flex-end;justify-content:center;max-width:180px}
+.ac-animal>svg{width:100%;height:100%;object-fit:contain}
+.ac-picture{height:100%;width:100%;max-width:240px}
+.ac-option.happy{border-color:#8bb496;background:#eef7eb}
+.ac-option.wrong{animation:wiggle .4s ease}
+.ac-feedback{flex:none;text-align:center;min-height:40px;padding:8px;font-size:17px;color:#7d688d;line-height:1.5}
+.ac-menu-art{align-items:flex-end!important;height:140px;gap:10px}
+.ac-menu-art>.ac-animal{max-height:130px;max-width:48%}
+.ac-menu-art>.ac-picture{width:48%;height:100%}
+.ac-settings-choices{display:flex;gap:10px;flex-wrap:wrap}
+.ac-settings-choices button{min-height:44px;padding:10px 16px;border:2px solid #e0d4e8;border-radius:14px;background:#fffdf8}
+.ac-settings-choices [aria-pressed=true]{background:#eee5f6;border-color:#b39bc9}
+@media(max-width:600px){.ac-main{padding:8px 12px}.ac-comparison{gap:12px;height:min(100%,220px)}.ac-option{padding:8px;border-radius:20px}.ac-feedback{font-size:15px}.ac-instruction h1{font-size:25px;margin:6px 0 10px}}
+@media(max-height:500px){.ac-main{padding-block:4px}.ac-instruction small{display:none}.ac-instruction h1{font-size:23px;margin:2px 0;line-height:1.4}.ac-comparison{height:min(100%,190px)}.ac-feedback{padding:4px;font-size:14px;min-height:28px}.ar-concepts .complete{min-height:0;flex:1;gap:4px;padding:10px}.ar-concepts .complete h1{font-size:26px;margin:4px}.ar-concepts .complete .medal{height:44px;width:44px;border-width:4px;line-height:36px;font-size:24px;margin:0 0 6px}.ar-concepts .complete p{margin:4px}.ar-concepts .completion-buttons button{min-height:44px;padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){.ac-option.wrong{animation:none}}
+.ar-concepts .ll-heading>small{display:block;letter-spacing:0;line-height:1.6;margin-top:12px}

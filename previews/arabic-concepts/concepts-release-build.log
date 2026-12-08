@@ -1,0 +1,22 @@
+
+> shape-land@1.0.0 build
+> vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 143 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                             0.59 kB │ gzip:   0.37 kB
+dist/assets/ArabicFindGame-CUOOBo9v.css     1.51 kB │ gzip:   0.68 kB
+dist/assets/worlds-BGJP7RoC.css             1.61 kB │ gzip:   0.59 kB
+dist/assets/ArabicConcepts-IiDINrUZ.css     3.03 kB │ gzip:   1.10 kB
+dist/assets/index-CDyD0SC5.css            234.75 kB │ gzip:  46.23 kB
+dist/assets/ArabicColors-9rUMnUF0.js        3.42 kB │ gzip:   1.56 kB
+dist/assets/PracticeSettings-CkJALrqZ.js    3.82 kB │ gzip:   1.71 kB
+dist/assets/ArabicShapes-B26UrIr1.js        7.73 kB │ gzip:   3.14 kB
+dist/assets/ArabicConcepts-Bpe1MAMu.js     11.56 kB │ gzip:   4.58 kB
+dist/assets/ArabicFindGame-A7PJAQyw.js     12.61 kB │ gzip:   5.22 kB
+dist/assets/ArabicWorld-CemxTt0R.js        24.05 kB │ gzip:   8.20 kB
+dist/assets/index-Bu0A0-Q0.js             486.91 kB │ gzip: 154.34 kB
+✓ built in 1.06s

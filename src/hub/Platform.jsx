@@ -18,6 +18,7 @@ import {ARCADE_GAMES} from '../letters/arcade/rounds';
 import {readPreferences} from '../letters/data/letters';
 import {stopVoice} from '../audio';
 import './platform.css';
+const ArabicConcepts=lazy(()=>import('../arabic/concepts/ArabicConcepts'));
 const ArabicShapes=lazy(()=>import('../arabic/worlds/ArabicShapes'));
 const ArabicColors=lazy(()=>import('../arabic/worlds/ArabicColors'));
 const ArabicWorld=lazy(()=>import('../arabic/ArabicWorld'));
@@ -33,6 +34,7 @@ export default function Platform({ShapeApp}){
  const GameComponent=game==='pair'?Matching:game==='picture'?PictureSorting:ARCADE_GAMES.some(g=>g.id===game)||['collector','tracing'].includes(game)?Arcade:LetterGame;
  if(page==='splash')return <Splash onEnter={home}/>;
  if(page==='shapes')return <ShapeApp home={home}/>;
+ if(page==='arabic-concepts')return <Suspense fallback={<p className="ar-loading" dir="rtl">نجهّز عالم المفاهيم…</p>}><ArabicConcepts home={home}/></Suspense>;
  if(page==='arabic-shapes')return <Suspense fallback={<p className="ar-loading" dir="rtl">نجهّز عالم الأشكال…</p>}><ArabicShapes home={home}/></Suspense>;
  if(page==='arabic-colors')return <Suspense fallback={<p className="ar-loading" dir="rtl">نجهّز عالم الألوان…</p>}><ArabicColors home={home}/></Suspense>;
  if(page==='arabic')return <Suspense fallback={<p className="ar-loading" dir="rtl">نجهّز عالم الحروف…</p>}><ArabicWorld home={home}/></Suspense>;
